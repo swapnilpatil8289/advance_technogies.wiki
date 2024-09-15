@@ -1,6 +1,6 @@
 Welcome to the advance_technogies wiki!
 
-1. Introduction of HADR
+1. Introduction of HADR [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/High-Availability-and-Disaster-Recovery-(HADR)-Technology)
 2. Introduction of Vertualization Technologies
 3. Introduction of Edge Computing
 4. Introduction of GenAI
