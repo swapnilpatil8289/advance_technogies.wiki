@@ -9,6 +9,6 @@ Welcome to the advance_technogies wiki!
 7. Introduction on IoT [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-on-IoT)
 8. Introduction of Virtual Reality [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-on-Virtual-Reality)
 9. Introduction on Docker [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-on-Docker)
-10. Introduction on Kubernates
+10. Introduction on Kubernates [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-on-Kubernates)
 11. Introduction on Artificial Intelligence [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-of-Artificial-Intelligence)
 12. Introduction on NoSQL [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-on-NoSQL)
