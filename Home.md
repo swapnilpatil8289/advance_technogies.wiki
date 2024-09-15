@@ -1,4 +1,4 @@
-Welcome to the advance_technogies wiki!
+Welcome to the Advance Technogies wiki!
 
 1. Introduction of HADR [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/High-Availability-and-Disaster-Recovery-(HADR)-Technology)
 2. Introduction of Vertualization Technologies [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-of-Vertualization-Technologies)
