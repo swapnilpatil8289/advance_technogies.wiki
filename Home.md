@@ -6,7 +6,7 @@ Welcome to the advance_technogies wiki!
 4. Introduction of GenAI [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-of-GenAI)
 5. Introduction on Advance Software Engineering [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-on-advance-Software-Engineering)
 6. Introduction on AWS cloud [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-on-AWS-cloud)
-7. Introduction on IoT
+7. Introduction on IoT [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-on-IoT)
 8. Introduction of Virtual Reality
 9. Introduction on Docker
 10. Introduction on Kubernates
