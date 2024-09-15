@@ -8,3 +8,7 @@ Welcome to the advance_technogies wiki!
 6. Introduction on AWS cloud
 7. Introduction on IoT
 8. Introduction of Virtual Reality
+9. Introduction on Docker
+10. Introduction on Kubernates
+11. Introduction on Artificial Intelligence
+12. Introduction on NoSQL
