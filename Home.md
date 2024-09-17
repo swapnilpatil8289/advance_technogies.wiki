@@ -1,4 +1,4 @@
-Welcome to the Advance Technogies wiki!
+Welcome to the Advance Technologies wiki!
 
 1. Introduction of HADR [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/High-Availability-and-Disaster-Recovery-(HADR)-Technology)
 2. Introduction of Vertualization Technologies [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-of-Vertualization-Technologies)
@@ -12,4 +12,4 @@ Welcome to the Advance Technogies wiki!
 10. Introduction on Kubernates [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-on-Kubernates)
 11. Introduction on Artificial Intelligence [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-of-Artificial-Intelligence)
 12. Introduction on NoSQL [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-on-NoSQL)
-13. Harnessing AI for a Sustainable Energy Future 
+13. Harnessing AI for a Sustainable Energy Future [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Harnessing-AI-for-a-Sustainable-Energy-Future)
