@@ -12,3 +12,4 @@ Welcome to the Advance Technogies wiki!
 10. Introduction on Kubernates [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-on-Kubernates)
 11. Introduction on Artificial Intelligence [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-of-Artificial-Intelligence)
 12. Introduction on NoSQL [link](https://github.com/swapnilpatil8289/advance_technogies/wiki/Introduction-on-NoSQL)
+13. Harnessing AI for a Sustainable Energy Future 
